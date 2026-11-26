@@ -1,11 +1,11 @@
 {
-  "latestVersion": "0.7.4",
-  "latestBuild": 16,
+  "latestVersion": "0.7.5",
+  "latestBuild": 17,
   "minSupportedVersion": "0.1.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.next2great.vibeterms",
   "releaseNotes": {
-    "ko": "업데이트 확인을 Google Play 기준으로 개선했습니다.",
-    "en": "Update checks now use Google Play.",
-    "ja": "アップデートの確認をGoogle Playに対応しました。"
+    "ko": "학습 경험을 개선하고 앱 내 리뷰 요청 기능을 추가했습니다.",
+    "en": "Improved the learning experience and added in-app review requests.",
+    "ja": "学習体験を改善し、アプリ内レビューのリクエスト機能を追加しました。"
   }
 }
