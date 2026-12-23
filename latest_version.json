@@ -1,11 +1,11 @@
 {
-  "latestVersion": "0.7.7",
-  "latestBuild": 19,
+  "latestVersion": "0.8.0",
+  "latestBuild": 20,
   "minSupportedVersion": "0.1.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.next2great.vibeterms",
   "releaseNotes": {
-    "ko": "용어와 실전 학습에서 AI에게 추가 질문을 보내는 기능을 개선했습니다.",
-    "en": "Improved AI follow-up questions for glossary terms and practice activities.",
-    "ja": "用語と実践学習からAIに追加質問する機能を改善しました。"
+    "ko": "• 매일 원하는 시간에 용어를 만날 수 있도록 학습 알림 켜기를 안내해요. 원하지 않으면 ‘다시 보지 않기’를 선택할 수 있어요.\n• 설정의 ‘개발자의 다른 앱’ 목록을 새로 정리했어요.",
+    "en": "• VibeTerms can now help you set up a daily learning reminder at a time you choose. Not interested? Just tap “Don't ask again.”\n• Updated the list of other apps by the developer in Settings.",
+    "ja": "• 好きな時間に用語を学べるよう、学習通知の設定をご案内します。不要な場合は「今後表示しない」を選べます。\n• 設定の「開発者の他のアプリ」一覧を更新しました。"
   }
 }
