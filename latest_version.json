@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.0.0",
-  "latestBuild": 23,
+  "latestVersion": "1.0.1",
+  "latestBuild": 24,
   "minSupportedVersion": "0.1.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.next2great.vibeterms",
   "releaseNotes": {
-    "ko": "• 브라질 포르투갈어를 지원해요. 용어 1,111개와 실전 프롬프트, 퀴즈까지 모두 포르투갈어로 볼 수 있어요.\n• 언어는 설정에서 바꿀 수 있고, 학습 기록은 그대로 유지돼요.",
-    "en": "• VibeTerms now speaks Brazilian Portuguese: all 1,111 terms, the practice prompts, and quizzes.\n• Change the language in Settings anytime. Your learning progress stays the same.",
-    "ja": "• ブラジルポルトガル語に対応しました。1,111の用語、実践プロンプト、クイズをすべてポルトガル語で読めます。\n• 言語は設定で変更でき、学習記録はそのまま残ります。",
-    "es": "• VibeTerms ya está también en portugués de Brasil: los 1111 términos, los prompts de Práctica y los quiz.\n• Puedes cambiar el idioma en Ajustes sin perder tu progreso.",
-    "pt-BR": "• O VibeTerms agora está em português do Brasil! Os 1.111 termos, os prompts da aba Prática e os quizzes.\n• Você pode trocar o idioma em Configurações sem perder seu progresso."
+    "ko": "• AI 추가학습이 더 쓸모 있어졌어요. 쉽게 이해하기, 내 작업에 써보기, AI 말·오류 풀이 중에서 골라 보세요.\n• 실전 화면에서 아는 내용만 칸에 적으면 질문이 완성돼요. 비워 두면 AI가 선택지를 제안해요.\n• 고른 학습 수준에 맞춰 질문이 달라져요.\n• 용어별 질문과 AI 말 예시 수백 개를 새로 썼어요.\n• \"AI가 이렇게 말할 수 있어요\" 문장을 바로 복사할 수 있어요.",
+    "en": "• Learn more with AI is more practical. Choose to understand a term, use it in your work, or decode a message or error.\n• In Practice, fill in what you know and the prompt is ready. AI suggests options for anything left blank.\n• Prompts now match your learning level.\n• Hundreds of term questions and sample AI messages are rewritten.\n• Over 200 English definitions are rewritten to be clear.\n• Sample AI messages can be copied with one tap.",
+    "ja": "• 「AIで追加学習」が実用的になりました。やさしく理解する、自分の作業で使う、AIの返答・エラーを読む、から選べます。\n• 実践では、わかる項目だけ入力すれば質問が完成します。空欄はAIが選択肢を提案します。\n• 学習レベルに合わせて質問が変わります。\n• 用語ごとの質問とAIの返答例を数百件書き直しました。\n• わかりにくかった200語以上の説明を書き直しました。\n• AIの返答例をワンタップでコピーできます。",
+    "es": "• Aprende más con IA ahora es más práctico: elige entre entender el término, usarlo en tu proyecto o descifrar un mensaje o error.\n• En Práctica, completa lo que sepas y la pregunta queda lista. La IA propone opciones para lo que dejes en blanco.\n• Las preguntas se adaptan a tu nivel.\n• Los mensajes de ejemplo de la IA se copian con un toque.",
+    "pt-BR": "• Aprenda mais com IA ficou mais prático: escolha entre entender o termo, usar no seu projeto ou decifrar uma mensagem ou erro.\n• Na aba Prática, preencha o que souber e a pergunta fica pronta. A IA sugere opções para o que ficar em branco.\n• As perguntas se adaptam ao seu nível.\n• Os exemplos de mensagens da IA podem ser copiados com um toque."
   }
 }
