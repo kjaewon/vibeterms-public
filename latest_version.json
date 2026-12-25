@@ -1,12 +1,13 @@
 {
-  "latestVersion": "0.9.0",
-  "latestBuild": 22,
+  "latestVersion": "1.0.0",
+  "latestBuild": 23,
   "minSupportedVersion": "0.1.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.next2great.vibeterms",
   "releaseNotes": {
-    "ko": "• 스페인어를 지원해요. 용어 1,111개와 실전 프롬프트, 퀴즈까지 모두 스페인어로 볼 수 있어요.\n• 언어는 설정에서 바꿀 수 있고, 학습 기록은 그대로 유지돼요.",
-    "en": "• VibeTerms now speaks Spanish: all 1,111 terms, the practice prompts, and quizzes.\n• Change the language in Settings anytime. Your learning progress stays the same.",
-    "ja": "• スペイン語に対応しました。1,111の用語、実践プロンプト、クイズをすべてスペイン語で読めます。\n• 言語は設定で変更でき、学習記録はそのまま残ります。",
-    "es": "• ¡VibeTerms ya está en español! Los 1111 términos, los prompts de Práctica y los quiz.\n• Puedes cambiar el idioma en Ajustes sin perder tu progreso."
+    "ko": "• 브라질 포르투갈어를 지원해요. 용어 1,111개와 실전 프롬프트, 퀴즈까지 모두 포르투갈어로 볼 수 있어요.\n• 언어는 설정에서 바꿀 수 있고, 학습 기록은 그대로 유지돼요.",
+    "en": "• VibeTerms now speaks Brazilian Portuguese: all 1,111 terms, the practice prompts, and quizzes.\n• Change the language in Settings anytime. Your learning progress stays the same.",
+    "ja": "• ブラジルポルトガル語に対応しました。1,111の用語、実践プロンプト、クイズをすべてポルトガル語で読めます。\n• 言語は設定で変更でき、学習記録はそのまま残ります。",
+    "es": "• VibeTerms ya está también en portugués de Brasil: los 1111 términos, los prompts de Práctica y los quiz.\n• Puedes cambiar el idioma en Ajustes sin perder tu progreso.",
+    "pt-BR": "• O VibeTerms agora está em português do Brasil! Os 1.111 termos, os prompts da aba Prática e os quizzes.\n• Você pode trocar o idioma em Configurações sem perder seu progresso."
   }
 }
