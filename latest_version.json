@@ -1,11 +1,12 @@
 {
-  "latestVersion": "0.8.1",
-  "latestBuild": 21,
+  "latestVersion": "0.9.0",
+  "latestBuild": 22,
   "minSupportedVersion": "0.1.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.next2great.vibeterms",
   "releaseNotes": {
-    "ko": "• 앱을 처음 열 때 기기 언어에 맞춰 한국어·영어·일본어로 시작해요.\n• 영어 단어를 악센트와 함께 입력해도 용어를 찾을 수 있어요.",
-    "en": "• The app now starts in your device language the first time you open it (English, Japanese, or Korean).\n• Search now finds terms whether or not you type accents.",
-    "ja": "• 初めてアプリを開くとき、端末の言語に合わせて日本語・英語・韓国語で始まります。\n• アクセント記号の有無にかかわらず用語を検索できます。"
+    "ko": "• 스페인어를 지원해요. 용어 1,111개와 실전 프롬프트, 퀴즈까지 모두 스페인어로 볼 수 있어요.\n• 언어는 설정에서 바꿀 수 있고, 학습 기록은 그대로 유지돼요.",
+    "en": "• VibeTerms now speaks Spanish: all 1,111 terms, the practice prompts, and quizzes.\n• Change the language in Settings anytime. Your learning progress stays the same.",
+    "ja": "• スペイン語に対応しました。1,111の用語、実践プロンプト、クイズをすべてスペイン語で読めます。\n• 言語は設定で変更でき、学習記録はそのまま残ります。",
+    "es": "• ¡VibeTerms ya está en español! Los 1111 términos, los prompts de Práctica y los quiz.\n• Puedes cambiar el idioma en Ajustes sin perder tu progreso."
   }
 }
