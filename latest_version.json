@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.0.1",
-  "latestBuild": 24,
+  "latestVersion": "1.0.2",
+  "latestBuild": 25,
   "minSupportedVersion": "0.1.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.next2great.vibeterms",
   "releaseNotes": {
-    "ko": "• AI 추가학습이 더 쓸모 있어졌어요. 쉽게 이해하기, 내 작업에 써보기, AI 말·오류 풀이 중에서 골라 보세요.\n• 실전 화면에서 아는 내용만 칸에 적으면 질문이 완성돼요. 비워 두면 AI가 선택지를 제안해요.\n• 고른 학습 수준에 맞춰 질문이 달라져요.\n• 용어별 질문과 AI 말 예시 수백 개를 새로 썼어요.\n• \"AI가 이렇게 말할 수 있어요\" 문장을 바로 복사할 수 있어요.",
-    "en": "• Learn more with AI is more practical. Choose to understand a term, use it in your work, or decode a message or error.\n• In Practice, fill in what you know and the prompt is ready. AI suggests options for anything left blank.\n• Prompts now match your learning level.\n• Hundreds of term questions and sample AI messages are rewritten.\n• Over 200 English definitions are rewritten to be clear.\n• Sample AI messages can be copied with one tap.",
-    "ja": "• 「AIで追加学習」が実用的になりました。やさしく理解する、自分の作業で使う、AIの返答・エラーを読む、から選べます。\n• 実践では、わかる項目だけ入力すれば質問が完成します。空欄はAIが選択肢を提案します。\n• 学習レベルに合わせて質問が変わります。\n• 用語ごとの質問とAIの返答例を数百件書き直しました。\n• わかりにくかった200語以上の説明を書き直しました。\n• AIの返答例をワンタップでコピーできます。",
-    "es": "• Aprende más con IA ahora es más práctico: elige entre entender el término, usarlo en tu proyecto o descifrar un mensaje o error.\n• En Práctica, completa lo que sepas y la pregunta queda lista. La IA propone opciones para lo que dejes en blanco.\n• Las preguntas se adaptan a tu nivel.\n• Los mensajes de ejemplo de la IA se copian con un toque.",
-    "pt-BR": "• Aprenda mais com IA ficou mais prático: escolha entre entender o termo, usar no seu projeto ou decifrar uma mensagem ou erro.\n• Na aba Prática, preencha o que souber e a pergunta fica pronta. A IA sugere opções para o que ficar em branco.\n• As perguntas se adaptam ao seu nível.\n• Os exemplos de mensagens da IA podem ser copiados com um toque."
+    "ko": "• 비유, 만나는 상황, 자주 하는 실수, 주의점을 277개 용어에서 새로 썼어요. 퀴즈 해설도 더 쉬워졌어요.\n• 실전 화면의 공식 문서 링크 두 개를 바로잡았어요.\n• 용어 내용이 업데이트 후 빠짐없이 반영되도록 고쳤어요.\n• 홈에서 뒤로 가기를 두 번 누르면 바로 종료돼요.",
+    "en": "• Analogies, situations, common mistakes, and cautions are rewritten for 277 terms, so quiz explanations are clearer too.\n• Official document links in Practice now have English names, and two broken links are fixed.\n• Term updates now always reach your device after an app update.\n• Press back twice on Home to exit the app.",
+    "ja": "• 277語のたとえ、出会う場面、よくある間違い、注意点を書き直しました。クイズの解説もわかりやすくなりました。\n• 実践の公式ドキュメントのリンク名が日本語になり、切れていた2つのリンクを直しました。\n• アプリの更新後、用語の内容が確実に反映されるようにしました。\n• ホームで戻るを2回押すと、すぐに終了できます。",
+    "es": "• Los enlaces a documentos oficiales en Práctica ahora tienen nombre en español, y corregimos dos que no funcionaban.\n• Mejoramos algunas analogías y situaciones de los términos.\n• El contenido nuevo de los términos ahora siempre llega al actualizar la app.\n• Pulsa atrás dos veces en Inicio para salir de la app.",
+    "pt-BR": "• Os links de documentos oficiais na aba Prática agora têm nome em português, e corrigimos dois que não funcionavam.\n• Melhoramos algumas analogias e situações dos termos.\n• O conteúdo novo dos termos agora sempre chega ao atualizar o app.\n• Pressione voltar duas vezes no Início para sair do app."
   }
 }
