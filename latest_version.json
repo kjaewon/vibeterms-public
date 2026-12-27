@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.0.2",
-  "latestBuild": 25,
+  "latestVersion": "1.0.3",
+  "latestBuild": 26,
   "minSupportedVersion": "0.1.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.next2great.vibeterms",
   "releaseNotes": {
-    "ko": "• 비유, 만나는 상황, 자주 하는 실수, 주의점을 277개 용어에서 새로 썼어요. 퀴즈 해설도 더 쉬워졌어요.\n• 실전 화면의 공식 문서 링크 두 개를 바로잡았어요.\n• 용어 내용이 업데이트 후 빠짐없이 반영되도록 고쳤어요.\n• 홈에서 뒤로 가기를 두 번 누르면 바로 종료돼요.",
-    "en": "• Analogies, situations, common mistakes, and cautions are rewritten for 277 terms, so quiz explanations are clearer too.\n• Official document links in Practice now have English names, and two broken links are fixed.\n• Term updates now always reach your device after an app update.\n• Press back twice on Home to exit the app.",
-    "ja": "• 277語のたとえ、出会う場面、よくある間違い、注意点を書き直しました。クイズの解説もわかりやすくなりました。\n• 実践の公式ドキュメントのリンク名が日本語になり、切れていた2つのリンクを直しました。\n• アプリの更新後、用語の内容が確実に反映されるようにしました。\n• ホームで戻るを2回押すと、すぐに終了できます。",
-    "es": "• Los enlaces a documentos oficiales en Práctica ahora tienen nombre en español, y corregimos dos que no funcionaban.\n• Mejoramos algunas analogías y situaciones de los términos.\n• El contenido nuevo de los términos ahora siempre llega al actualizar la app.\n• Pulsa atrás dos veces en Inicio para salir de la app.",
-    "pt-BR": "• Os links de documentos oficiais na aba Prática agora têm nome em português, e corrigimos dois que não funcionavam.\n• Melhoramos algumas analogias e situações dos termos.\n• O conteúdo novo dos termos agora sempre chega ao atualizar o app.\n• Pressione voltar duas vezes no Início para sair do app."
+    "ko": "• AI 에이전트, Android 개발 등 새 용어 34개와 실전 7개를 더했어요.\n• 앱을 열지 않아도 홈 화면 위젯이 날마다 새 용어를 보여줘요.\n• 학습 알림이 14일에서 한 달로 길어졌고, 언어를 바꾸면 알림도 바뀐 언어로 와요.\n• 유럽에서는 광고를 보기 전에 광고와 사용 통계 동의 여부를 고를 수 있어요.\n• 앱 안정성을 개선했어요.",
+    "en": "• Added 34 new terms on AI agents, Android development and more, plus 7 Practice items.\n• The home screen widget now shows a new term every day, even if you don't open the app.\n• Learning reminders now continue for a month instead of 14 days, and follow your app language when you change it.\n• In Europe, you can choose your ad and usage data consent before watching an ad.\n• Stability improvements.",
+    "ja": "• AIエージェントやAndroid開発などの新しい用語34個と、実践7件を追加しました。\n• アプリを開かなくても、ホーム画面のウィジェットに毎日新しい用語が表示されます。\n• 学習通知が14日間から1か月に延び、言語を変えると通知もその言語で届きます。\n• ヨーロッパでは、広告を見る前に、広告と利用統計に同意するかどうかを選べます。\n• アプリの安定性を改善しました。",
+    "es": "• Agregamos 34 términos nuevos, como agentes de IA y desarrollo Android, y 7 prácticas.\n• El widget de la pantalla de inicio muestra un término nuevo cada día, aunque no abras la app.\n• Los recordatorios ahora duran un mes en lugar de 14 días y siguen el idioma que elijas en la app.\n• En Europa puedes decidir tu consentimiento para anuncios y estadísticas antes de ver un anuncio.\n• Mejoras de estabilidad.",
+    "pt-BR": "• Adicionamos 34 termos novos, como agentes de IA e desenvolvimento Android, e 7 práticas.\n• O widget da tela inicial mostra um termo novo por dia, mesmo sem abrir o app.\n• Os lembretes agora duram um mês em vez de 14 dias e seguem o idioma escolhido no app.\n• Na Europa, você pode escolher seu consentimento para anúncios e estatísticas antes de ver um anúncio.\n• Melhorias de estabilidade."
   }
 }
