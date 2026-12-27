@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.0.3",
-  "latestBuild": 26,
+  "latestVersion": "1.0.4",
+  "latestBuild": 27,
   "minSupportedVersion": "0.1.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.next2great.vibeterms",
   "releaseNotes": {
-    "ko": "• AI 에이전트, Android 개발 등 새 용어 34개와 실전 7개를 더했어요.\n• 앱을 열지 않아도 홈 화면 위젯이 날마다 새 용어를 보여줘요.\n• 학습 알림이 14일에서 한 달로 길어졌고, 언어를 바꾸면 알림도 바뀐 언어로 와요.\n• 유럽에서는 광고를 보기 전에 광고와 사용 통계 동의 여부를 고를 수 있어요.\n• 앱 안정성을 개선했어요.",
-    "en": "• Added 34 new terms on AI agents, Android development and more, plus 7 Practice items.\n• The home screen widget now shows a new term every day, even if you don't open the app.\n• Learning reminders now continue for a month instead of 14 days, and follow your app language when you change it.\n• In Europe, you can choose your ad and usage data consent before watching an ad.\n• Stability improvements.",
-    "ja": "• AIエージェントやAndroid開発などの新しい用語34個と、実践7件を追加しました。\n• アプリを開かなくても、ホーム画面のウィジェットに毎日新しい用語が表示されます。\n• 学習通知が14日間から1か月に延び、言語を変えると通知もその言語で届きます。\n• ヨーロッパでは、広告を見る前に、広告と利用統計に同意するかどうかを選べます。\n• アプリの安定性を改善しました。",
-    "es": "• Agregamos 34 términos nuevos, como agentes de IA y desarrollo Android, y 7 prácticas.\n• El widget de la pantalla de inicio muestra un término nuevo cada día, aunque no abras la app.\n• Los recordatorios ahora duran un mes en lugar de 14 días y siguen el idioma que elijas en la app.\n• En Europa puedes decidir tu consentimiento para anuncios y estadísticas antes de ver un anuncio.\n• Mejoras de estabilidad.",
-    "pt-BR": "• Adicionamos 34 termos novos, como agentes de IA e desenvolvimento Android, e 7 práticas.\n• O widget da tela inicial mostra um termo novo por dia, mesmo sem abrir o app.\n• Os lembretes agora duram um mês em vez de 14 dias e seguem o idioma escolhido no app.\n• Na Europa, você pode escolher seu consentimento para anúncios e estatísticas antes de ver um anúncio.\n• Melhorias de estabilidade."
+    "ko": "• 메타 뮤즈, 클로드 듀엣, 챗GPT 닷츠, 그록 봇 실전 예시를 바로 써 볼 수 있는 상황으로 새로 썼어요. AI 구독료 줄이기, 앱 운영 메일 챙기기, 사용자 문의 답장 준비, 웹앱 점검을 만나 보세요.",
+    "en": "• Practice examples for Meta Muse, Claude Duet, ChatGPT Dots and Grok Bot are rewritten around everyday situations: cutting AI subscriptions, catching must-read app emails, preparing replies to users and testing your web app.",
+    "ja": "• Meta Muse、Claude Duet、ChatGPT Dots、Grok Botの実践例を、すぐ試せる場面に書き直しました。AI利用料の見直し、アプリ運営メールの確認、問い合わせへの返信準備、Webアプリの点検を試せます。",
+    "es": "• Reescribimos las prácticas de Meta Muse, Claude Duet, ChatGPT Dots y Grok Bot con situaciones cotidianas: reducir suscripciones de IA, no perder correos clave de tu app, preparar respuestas a usuarios y probar tu web.",
+    "pt-BR": "• Reescrevemos as práticas de Meta Muse, Claude Duet, ChatGPT Dots e Grok Bot com situações do dia a dia: reduzir assinaturas de IA, não perder e-mails importantes do app, preparar respostas a usuários e testar seu web app."
   }
 }
