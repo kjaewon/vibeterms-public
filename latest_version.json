@@ -1,13 +1,15 @@
 {
-  "latestVersion": "1.0.4",
-  "latestBuild": 27,
+  "latestVersion": "1.1.0",
+  "latestBuild": 28,
   "minSupportedVersion": "0.1.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.next2great.vibeterms",
   "releaseNotes": {
-    "ko": "• 메타 뮤즈, 클로드 듀엣, 챗GPT 닷츠, 그록 봇 실전 예시를 바로 써 볼 수 있는 상황으로 새로 썼어요. AI 구독료 줄이기, 앱 운영 메일 챙기기, 사용자 문의 답장 준비, 웹앱 점검을 만나 보세요.",
-    "en": "• Practice examples for Meta Muse, Claude Duet, ChatGPT Dots and Grok Bot are rewritten around everyday situations: cutting AI subscriptions, catching must-read app emails, preparing replies to users and testing your web app.",
-    "ja": "• Meta Muse、Claude Duet、ChatGPT Dots、Grok Botの実践例を、すぐ試せる場面に書き直しました。AI利用料の見直し、アプリ運営メールの確認、問い合わせへの返信準備、Webアプリの点検を試せます。",
-    "es": "• Reescribimos las prácticas de Meta Muse, Claude Duet, ChatGPT Dots y Grok Bot con situaciones cotidianas: reducir suscripciones de IA, no perder correos clave de tu app, preparar respuestas a usuarios y probar tu web.",
-    "pt-BR": "• Reescrevemos as práticas de Meta Muse, Claude Duet, ChatGPT Dots e Grok Bot com situações do dia a dia: reduzir assinaturas de IA, não perder e-mails importantes do app, preparar respostas a usuários e testar seu web app."
+    "ko": "• 앱을 프랑스어와 독일어로도 쓸 수 있어요. 용어 설명, 퀴즈, 실전 프롬프트까지 모두 볼 수 있고, 설정의 앱 언어에서 바꾸면 돼요.",
+    "en": "• VibeTerms now speaks French and German, including term explanations, quizzes and practice prompts. Switch in Settings under App Language.",
+    "ja": "• フランス語とドイツ語でも使えるようになりました。用語の説明、クイズ、実践プロンプトまで対応しています。設定のアプリの言語から切り替えられます。",
+    "es": "• VibeTerms ya está disponible en francés y alemán, con explicaciones, quiz y prompts de práctica. Cambia el idioma en Configuración.",
+    "pt-BR": "• O VibeTerms agora também está em francês e alemão, com explicações, quiz e prompts de prática. Troque o idioma nas Configurações.",
+    "fr": "• VibeTerms est maintenant disponible en français : explications des termes, quiz et prompts de pratique. Changez de langue dans les réglages.",
+    "de": "• VibeTerms gibt es jetzt auf Deutsch: mit Begriffserklärungen, Quiz und Praxis-Prompts. Die Sprache ändern Sie in den Einstellungen."
   }
 }
