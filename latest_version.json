@@ -1,15 +1,15 @@
 {
-  "latestVersion": "1.1.0",
-  "latestBuild": 28,
+  "latestVersion": "1.1.1",
+  "latestBuild": 29,
   "minSupportedVersion": "0.1.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.next2great.vibeterms",
   "releaseNotes": {
-    "ko": "• 앱을 프랑스어와 독일어로도 쓸 수 있어요. 용어 설명, 퀴즈, 실전 프롬프트까지 모두 볼 수 있고, 설정의 앱 언어에서 바꾸면 돼요.",
-    "en": "• VibeTerms now speaks French and German, including term explanations, quizzes and practice prompts. Switch in Settings under App Language.",
-    "ja": "• フランス語とドイツ語でも使えるようになりました。用語の説明、クイズ、実践プロンプトまで対応しています。設定のアプリの言語から切り替えられます。",
-    "es": "• VibeTerms ya está disponible en francés y alemán, con explicaciones, quiz y prompts de práctica. Cambia el idioma en Configuración.",
-    "pt-BR": "• O VibeTerms agora também está em francês e alemão, com explicações, quiz e prompts de prática. Troque o idioma nas Configurações.",
-    "fr": "• VibeTerms est maintenant disponible en français : explications des termes, quiz et prompts de pratique. Changez de langue dans les réglages.",
-    "de": "• VibeTerms gibt es jetzt auf Deutsch: mit Begriffserklärungen, Quiz und Praxis-Prompts. Die Sprache ändern Sie in den Einstellungen."
+    "ko": "• 용어 설명을 더 정확하고 쉽게 고쳤어요. 용어 350개의 쉬운 설명을 예시와 함께 새로 썼어요.",
+    "en": "• Term explanations are now more accurate and easier to read. The simple explanations of 350 terms have been rewritten.",
+    "ja": "• 用語の説明を、より正確でわかりやすく直しました。350語の「やさしい説明」を書き直しています。",
+    "es": "• Corregimos errores en las explicaciones de los términos.",
+    "pt-BR": "• Corrigimos erros nas explicações dos termos.",
+    "fr": "• Nous avons corrigé des erreurs dans les explications des termes.",
+    "de": "• Wir haben Fehler in den Begriffserklärungen korrigiert."
   }
 }
